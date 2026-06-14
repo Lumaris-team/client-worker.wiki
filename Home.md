@@ -1,1 +1,1 @@
-Welcome to the dashboard wiki!
+Here, you'll find some explanations. You can know how the repository have to be deployed, and what are the principals features.
