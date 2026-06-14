@@ -1,0 +1,1 @@
+You'll find the same documentations in the main branch, in `docs/`.
