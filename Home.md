@@ -20,17 +20,6 @@ Lumaris provides:
 - **Supabase**: Authentication and user management
 - **MEGA.nz**: Cloud storage integration
 
-## ⚠️ Important Warning
-
-**Any modification of this code will result in your account no longer being officially accessible on Lumaris.**
-
-If you modify the server code:
-- ❌ Your instance will no longer be supported by the official Lumaris platform
-- ❌ You must handle all deployment and maintenance yourself
-- ❌ No official support will be provided
-- ❌ You need to manage your own domain and hosting
-- ❌ Complete autonomy required for all technical aspects
-
 ## Documentation
 
 Detailed technical documentation is available in the repository README files:
